@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "aoc main input",
+      "args": [
+        "input.txt"
+      ],
+      "console": "integratedTerminal",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/solution.py"
+    }
+  ]
+}
